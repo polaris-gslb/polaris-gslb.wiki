@@ -34,29 +34,29 @@ Example LB configuration:
 
 ```yaml
 globalnames:
-    wiki.myco.com:
-        pool: wiki
+    www.example.com:
+        pool: www
         ttl: 1
 
 pools:
-    myapp:
+    www:
         fallback: any
         lb_method: twrr
         max_addrs_returned: 2
         members:
             172.16.1.1:
-                name: wiki1-dc1
+                name: www1-dc1
                 weight: 3
             10.1.1.2:
-                name: wiki2-dc2
+                name: www2-dc2
                 weight: 2
             10.1.1.1:
-                name: wiki3-dc2
+                name: www3-dc2
                 weight: 3
-        monitor: http_status
+        monitor: http
         monitor_params:
-            hostname: wiki.myco.com
-            path: /healthcheck?check_all=1
+            hostname: www.example.com
+            url_path: /healthcheck?check_all=1
             port: 81
             frequency: 5
             timeout: 1
