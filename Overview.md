@@ -18,10 +18,8 @@ memcache) and the load balancing algorithm selected.
 Some of the supported features:
 
 - Parametrized health checks(retries, interval, timeout etc.):
-    - TCP connect(socket open)
-    - TCP content(regexp pattern matching)
-    - HTTP/S status(match status code).
-
+    - TCP
+    - HTTP
 - Load balancing methods:
     - Weighted round-robin
     - Topology weighted round-robin(distributes queries according to a topology
@@ -30,7 +28,7 @@ Some of the supported features:
 - Up to 32 addresses returned in a response.
 
 - Different ways to react when all pool members are DOWN(fallback), respond
-with: REFUSED, NODATA or any IPs configured.
+with: REFUSED, NOERROR/nodata or any IPs configured.
 
 Example LB configuration:
 
