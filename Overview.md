@@ -1,7 +1,7 @@
-The solution is implemented in the form of PowerDNS authoritative server
+The solution is implemented in a form of PowerDNS authoritative server
 enhancement and consists of:
 
-1) Health tracker - takes in a configuration dictionary specifying pools
+1) Polaris health - takes in a configuration dictionary specifying pools
 of backend servers, associated health checks etc., builds a health state
 table, iterates over it periodically and issues health probes that get
 processed asynchronously by a pool of worker processes, communication
@@ -9,28 +9,13 @@ between the central synchronization process and the workers is
 via multiprocessing.Queue(). State information is propagated into a shared
 memory(memcache). Runs as a daemon.
 
-2) Distributor - PowerDNS Remote Backend JSON-API client, performs DNS
+2) Polaris PDNS - PowerDNS Remote Backend JSON-API plugin, performs DNS
 query distribution according to the health state(sync-ed periodically from
 memcache) and the load balancing algorithm selected.
 
 ![](overview.jpg)
 
-Some of the supported features:
-
-- Parametrized health checks(retries, interval, timeout etc.):
-    - TCP
-    - HTTP
-- Load balancing methods:
-    - Weighted round-robin
-    - Topology weighted round-robin(distributes queries according to a topology
-    map(direct clients to the end-points in the same region/datacenter)).
-
-- Up to 32 addresses returned in a response.
-
-- Different ways to react when all pool members are DOWN(fallback), respond
-with: REFUSED, NOERROR/nodata or any IPs configured.
-
-Example LB configuration:
+LB configuration:
 
 ```yaml
 globalnames:
@@ -62,7 +47,7 @@ pools:
             timeout: 1
 ```
 
-Example topology configuration:
+Topology configuration:
 
 ```yaml
 datacenter1:
@@ -71,5 +56,4 @@ datacenter2:
     - 10.1.1.0/16
 ```
 
-Updating the configuration(involves the health tracker restart) does not impact
-front-end DNS resolution and is seamless to the clients.
+Updating the configuration(involves the health tracker restart) does not impact the front-end DNS resolution and is seamless to the clients.
