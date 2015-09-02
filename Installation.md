@@ -1,66 +1,67 @@
-## Installation notes
-
 ### Requirements
 
-- PowerDNS
-- Python3.4
+- PowerDNS Authoritative Server
 - memcache
+- Python3.4+
 - pyyaml
 - python3-memcached
 - python-daemon-3K
 
-### PowerDNS
+### Installation
 
-PDNS needs to be compiled with Remote Backend support, example installation from sorce:
+Install memcache and ensure it is running.
+
+### PowerDNS Authoritative Server
+
+PDNS needs to be built with Remote Backend support, example installation from source(requires Boost libs installed):
 
 ```shell
-REPO_ROOT=/home/user/polaris-core
-PDNS_VERSION=3.4.5
+PDNS_VERSION=3.4.6
+POLARIS_REPO=/home/user/polaris-core
 
+# download and build PDNS
 wget -P /tmp/ https://downloads.powerdns.com/releases/pdns-${PDNS_VERSION}.tar.bz2
 tar -xvf /tmp/pdns-${PDNS_VERSION}.tar.bz2 -C /tmp
 cd /tmp/pdns-${PDNS_VERSION}
 ./configure --with-modules="remote" && make -j 8 && make install
-cp pdns/pdns /etc/init.d/ 
+
+# install pdns init script
+cp pdns/pdns /etc/init.d/
+
+# add pdns to start-up 
+chkconfig --add pdns
+
+# clean up
 rm -rf /tmp/pdns-${PDNS_VERSION}.tar.bz2 /tmp/pdns-${PDNS_VERSION}
 
-# copy pdns config file, this has all caching disabled
-cp ${REPO_ROOT}/config/pdns.conf /usr/local/etc/
-
-# add to startup
-chkconfig --add pdns
+# install Polaris-specific PDNS configuration file
+cp ${POLARIS_REPO}/config/pdns.conf /usr/local/etc/
 ```
 
-### Polaris core
-
+### Polaris
 ```
-python3 setup.py install
+sudo python3 setup.py install
 ```
 
 This will create the following directory topology:
-
 ```
 /opt/polaris/
 ├── bin
-│   ├── check-polaris
-│   ├── polaris-distributor
-│   └── polaris-health
-├── etc
-│   └── polaris
-│       ├── base.yaml.dist
-│       ├── lb.yaml.dist
-│       └── topology.yaml.dist
-└── var
-    └── run
+│   ├── check-pdns
+│   ├── check-polaris-health
+│   ├── polaris-health
+│   └── polaris-pdns
+└── etc
+    ├── polaris-health.yaml.dist
+    ├── polaris-lb.yaml.dist
+    ├── polaris-pdns.yaml.dist
+    └── polaris-topology.yaml.dist
 ```
 
-Copy base.yaml.dist to base.yaml, lb.yaml.dist to lb.yaml and topology.yaml.dist to topology.yaml and review the files.
+Create /opt/polaris/etc/polaris-lb.yaml - the only required configuration file.
 
-Set path to python3 executable in `/opt/polaris/bin/polaris-distributor`
+Set path to python3 executable in /usr/local/etc/pdns.conf `remote-connection-string` parameters
 
 Start pdns `/etc/init.d/pdns start`
 
-Use `/opt/polaris/polaris-health [start|restart|stop]` to control the health tracker application.
-
-
-
+Use `/opt/polaris/polaris-health [start|restart|stop]` to control the Polaris health application.
