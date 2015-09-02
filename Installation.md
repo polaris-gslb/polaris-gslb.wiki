@@ -1,4 +1,4 @@
-### Requirements
+#### Dependancies
 
 - PowerDNS Authoritative Server
 - memcache
@@ -7,19 +7,16 @@
 - python3-memcached
 - python-daemon-3K
 
-### Installation
+First, make sure you have Python3.4+ and memcache installed and running.
 
-Install Python3.4+ and memcache.
+#### Install PowerDNS Authoritative Server
 
-### PowerDNS Authoritative Server
-
-PDNS needs to be built with Remote Backend support, example installation from source(requires Boost libs installed):
+PowerDNS needs to be built with Remote Backend support, example installation from source(requires Boost libraries):
 
 ```shell
 PDNS_VERSION=3.4.6
-POLARIS_REPO=/home/user/polaris-core
 
-# download and build PDNS
+# download and build pdns
 wget -P /tmp/ https://downloads.powerdns.com/releases/pdns-${PDNS_VERSION}.tar.bz2
 tar -xvf /tmp/pdns-${PDNS_VERSION}.tar.bz2 -C /tmp
 cd /tmp/pdns-${PDNS_VERSION}
@@ -33,14 +30,13 @@ chkconfig --add pdns
 
 # clean up
 rm -rf /tmp/pdns-${PDNS_VERSION}.tar.bz2 /tmp/pdns-${PDNS_VERSION}
-
-# install Polaris-specific PDNS configuration file
-cp ${POLARIS_REPO}/config/pdns.conf /usr/local/etc/
 ```
 
-### Polaris
+#### Install Polaris GSLB
 ```
-sudo python3 setup.py install
+https://github.com/polaris-gslb/polaris-gslb.git
+cd polaris-gslb
+python3 setup.py install
 ```
 This should also install pyyaml, python3-memcached and python-daemon-3K libraries via PIP.
 
@@ -59,12 +55,20 @@ The following directory structure is created:
     └── polaris-topology.yaml.dist
 ```
 
-Copy /opt/polaris/etc/*.dist files into *.yaml or create new.
+Install the Polaris-specific PDNS configuration file
+```shell
+cp config/pdns.conf /usr/local/etc/
+```
 
-Setup the GSLB configuration in polaris-lb.yaml
+Set a correct path to python3 executable in /usr/local/etc/pdns.conf `remote-connection-string` parameter
 
-Set path to python3 executable in /usr/local/etc/pdns.conf(taken from polaris-core/config/pdns.conf) `remote-connection-string` parameters
+Copy /opt/polaris/etc/*.dist files into *.yaml or create new ones and configure:
+
+- polaris-lb.yaml - LB configuration
+- polaris-topology.yaml - topology configuration
+- polaris-health.yaml - Polaris health general parameters
+- polaris-pdns.yaml - Polaris PDNS general parameters
 
 Start pdns `/etc/init.d/pdns start`
 
-Use `/opt/polaris/polaris-health [start|restart|stop]` to control the Polaris health application.
+Use `/opt/polaris/polaris-health [-d] (start|restart|stop)` to control the Polaris health application.
