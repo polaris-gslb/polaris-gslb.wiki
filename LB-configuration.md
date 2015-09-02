@@ -1,23 +1,60 @@
-## /opt/polaris/etc/polaris-lb.yaml
+LB configuration file /opt/polaris/etc/polaris-lb.yaml consists of two sections:
+- pools:
+    - Defines pools of backend server end-points, health monitor, load balancing method and other associated information.
+- globalnames:
+    - Define FQDNs to perform GSLB against
 
-### Monitors
-
-Synopsis:
+Example:
 ```yaml
 pools:
-  test_pool1:
-    monitor: http
-    monitor_params: 
-      path: /health.html 
-      interval: 30
+    www-example:
+        monitor: http
+        monitor_params:
+            use_ssl: true
+            hostname: www.example.com
+            url_path: /healthcheck?check_all=true
+        lb_method: twrr 
+        fallback: any
+        max_addrs_returned: 2
+        members:
+            10.1.1.2:
+                name: www1-dc1
+                weight: 1
+            10.1.1.3:
+                name: www2-dc1
+                weight: 1
+            192.168.1.2:
+                name: www3-dc2
+                weight: 1
+            192.168.1.3:
+                name: www4-dc2
+                weight: 1
+
+globalnames:
+    www.example.com:
+        pool: www-example
+        ttl: 1
 ```
 
-Monitors can have parameters:
-```yaml
-monitor_params: 
-  key1: value1 
-  key2: value2
-```  
+# pools
+
+Parameters:
+- monitor, monitor_params: health monitor configuration, see below.
+- lb_method - load balancing method to use
+    - wrr: weighted round-robin
+    - twrr: topology weighted round-robin 
+- fallback - resolution behavior when all members of the pool are DOWN
+    - any: default, perform distribution amongst all the configured members(ignore health status)
+    - refuse: refuse queries
+    - nodata: respond with NOERROR and an empty RR-set
+- max_addrs_returned - maximum number of A records to return in response, default is 1
+
+## members
+Parameters:
+- name: name or description of the member, informational only
+- weight: weight of the server, if set to 0 the server is disabled
+ 
+## Monitors
 
 Common optional params:
 - interval: how often perform a probe, seconds, min: 1, max: 3600
@@ -72,3 +109,5 @@ pools:
       timeout: 0.1
       match_re: up
 ```
+
+# globalnames
