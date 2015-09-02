@@ -9,7 +9,7 @@
 
 ### Installation
 
-Install memcache and ensure it is running.
+Install Python3.4+ and memcache.
 
 ### PowerDNS Authoritative Server
 
@@ -42,8 +42,9 @@ cp ${POLARIS_REPO}/config/pdns.conf /usr/local/etc/
 ```
 sudo python3 setup.py install
 ```
+This should also install pyyaml, python3-memcached and python-daemon-3K libraries via PIP.
 
-This will create the following directory topology:
+The following directory structure is created:
 ```
 /opt/polaris/
 ├── bin
@@ -58,9 +59,11 @@ This will create the following directory topology:
     └── polaris-topology.yaml.dist
 ```
 
-Create /opt/polaris/etc/polaris-lb.yaml - the only required configuration file.
+Copy /opt/polaris/etc/*.dist files into *.yaml or create new.
 
-Set path to python3 executable in /usr/local/etc/pdns.conf `remote-connection-string` parameters
+Setup the GSLB configuration in polaris-lb.yaml
+
+Set path to python3 executable in /usr/local/etc/pdns.conf(taken from polaris-core/config/pdns.conf) `remote-connection-string` parameters
 
 Start pdns `/etc/init.d/pdns start`
 
