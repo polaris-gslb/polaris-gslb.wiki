@@ -1,4 +1,4 @@
-The solution is implemented in a form of PowerDNS authoritative server
+The solution is implemented in a form of PowerDNS Authoritative Server
 enhancement and consists of:
 
 1) Polaris health - takes in a configuration dictionary specifying pools
