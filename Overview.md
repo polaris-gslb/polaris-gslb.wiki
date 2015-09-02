@@ -15,8 +15,9 @@ memcache) and the load balancing algorithm selected.
 
 ![](overview.jpg)
 
-LB configuration:
+Configuration example:
 
+polaris-lb.yaml
 ```yaml
 globalnames:
     www.example.com:
@@ -47,8 +48,7 @@ pools:
             timeout: 1
 ```
 
-Topology configuration:
-
+polaris-topology.yaml
 ```yaml
 datacenter1:
     - 172.16.1.0/24
