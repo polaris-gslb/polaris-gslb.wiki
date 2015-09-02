@@ -111,3 +111,7 @@ pools:
 ```
 
 # globalnames
+
+Parameters:
+- pool: pool name to associate with this globalname
+- ttl: Time To Live value in DNS responses
