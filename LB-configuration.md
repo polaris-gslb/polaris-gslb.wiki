@@ -49,7 +49,7 @@ Parameters:
     - nodata: respond with NOERROR and an empty RR-set
 - max_addrs_returned - maximum number of A records to return in response, default is 1
 
-## members
+### members
 Parameters:
 - name: name or description of the member, informational only
 - weight: weight of the server, if set to 0 the server is disabled
