@@ -28,20 +28,16 @@ pools:
             url_path: /healthcheck?check_all=true
         lb_method: twrr 
         fallback: any
-        max_addrs_returned: 2
         members:
-            10.1.1.2:
+            10.1.1.1:
                 name: www1-dc1
-                weight: 1
-            10.1.1.3:
-                name: www2-dc1
-                weight: 1
+                weight: 3
+            172.16.1.1:
+                name: www2-dc2
+                weight: 2
             172.16.1.2:
                 name: www3-dc2
-                weight: 1
-            172.16.1.3:
-                name: www4-dc2
-                weight: 1
+                weight: 3
 
 globalnames:
     www.example.com:
@@ -52,9 +48,9 @@ globalnames:
 polaris-topology.yaml
 ```yaml
 datacenter1:
-    - 172.16.1.0/24
+    - 10.1.1.0/24
 datacenter2:
-    - 10.1.1.0/16
+    - 172.16.0.0/16
 ```
 
 Updating the configuration(involves the health tracker restart) does not impact the front-end DNS resolution and is seamless to the clients.
