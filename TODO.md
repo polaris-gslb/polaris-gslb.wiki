@@ -1,0 +1,1 @@
+- "polaris-health start" should throw an exception if polaris health fails to start, with the current implementation switching to daemon mode it's not possible to perform pid file creation or any other checks. 
