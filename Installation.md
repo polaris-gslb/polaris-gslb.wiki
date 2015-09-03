@@ -46,18 +46,23 @@ The following directory structure is created:
 ├── bin
 │   ├── check-pdns
 │   ├── check-polaris-health
+│   ├── get-generic-state
+│   ├── get-heartbeat
+│   ├── get-ppdns-state
 │   ├── polaris-health
 │   └── polaris-pdns
-└── etc
-    ├── polaris-health.yaml.dist
-    ├── polaris-lb.yaml.dist
-    ├── polaris-pdns.yaml.dist
-    └── polaris-topology.yaml.dist
+├── etc
+│   ├── pdns.conf.dist
+│   ├── polaris-health.yaml.dist
+│   ├── polaris-lb.yaml.dist
+│   ├── polaris-pdns.yaml.dist
+│   └── polaris-topology.yaml.dist
+└── run
 ```
 
 Install the Polaris-specific PDNS configuration file
 ```shell
-cp config/pdns.conf /usr/local/etc/
+cp /opt/polaris/etc/pdns.conf.dist /usr/local/etc/pdns.conf
 ```
 
 Set a correct path to python3 executable in /usr/local/etc/pdns.conf `remote-connection-string` parameter
@@ -71,4 +76,4 @@ Copy /opt/polaris/etc/*.dist files into *.yaml or create new ones and configure:
 
 Start pdns `/etc/init.d/pdns start`
 
-Use `/opt/polaris/polaris-health [-d] (start|restart|stop)` to control the Polaris health application.
+Use `/opt/polaris/bin/polaris-health [-d] (start|restart|stop)` to control the Polaris health application.
