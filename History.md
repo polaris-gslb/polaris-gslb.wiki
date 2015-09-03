@@ -6,7 +6,7 @@
 - Added a new pool fallback option "nodata" - return a NOERROR response with no answer section data
 - Improved Polaris Health shutdown mechanism  
 - Improved logging, Polaris PDNS will now log into PowerDNS instead of syslog  
-- Improved the configuration handling logic
+- Reworked the configuration handling logic
   
 #### v0.2.1 (June-2015)
 - New optional pool parameter "max_addrs_returned" allows multiple A records to be returned in a DNS response
