@@ -45,8 +45,8 @@ Parameters:
     - twrr: topology weighted round-robin 
 - fallback - resolution behavior when all members of the pool are DOWN
     - any: default, perform distribution amongst all the configured members(ignore health status)
-    - refuse: refuse queries
-    - nodata: respond with NOERROR and an empty RR-set
+    - refuse: refuse all queries
+Note: fallback is set to "any" with all member weights set to 0 will result in a NOERROR response with no answer section data.
 - max_addrs_returned - maximum number of A records to return in response, default is 1
 
 ### members
