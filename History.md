@@ -3,7 +3,6 @@
 - Polaris Health will now expose the internal health state table in a generic format(an addition to the Polaris PDNS distribution format), available in memcache under "polaris_health:generic_state" key
 - Collapsed "tcp_connect" and "tcp_content" into a unified "tcp" monitor
 - Collapsed "http_status" and "https_status" into a unified "http" monitor
-- Added a new pool fallback option "nodata" - return a NOERROR response with no answer section data
 - Improved Polaris Health shutdown mechanism  
 - Improved logging, Polaris PDNS will now log into PowerDNS instead of syslog  
 - Reworked the configuration handling logic
