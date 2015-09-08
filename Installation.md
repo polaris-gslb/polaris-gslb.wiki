@@ -2,7 +2,7 @@
 
 - PowerDNS Authoritative Server
 - memcache
-- Python3.4+
+- Python3.4.3+
 - pyyaml
 - python3-memcached
 - python-daemon-3K
