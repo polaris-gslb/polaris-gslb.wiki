@@ -7,7 +7,7 @@
 - python3-memcached
 - python-daemon-3K
 
-First, make sure you have Python3.4+ and memcache installed and running.
+First, make sure you have Python**3.4.3+** and memcache installed and running.
 
 #### Install PowerDNS Authoritative Server
 
