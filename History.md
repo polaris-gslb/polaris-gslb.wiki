@@ -1,3 +1,7 @@
+### v0.3.1
+- fixed #4
+- increased TCP monitor default timeout from 1 to 2
+
 #### v0.3.0 (Sep-2015)
 - Split Polaris Health and Polaris PowerDNS into two individual packages
 - Polaris Health will now expose the internal health state table in a generic format(an addition to the Polaris PDNS distribution format), available in memcache under "polaris_health:generic_state" key
