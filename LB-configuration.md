@@ -68,7 +68,7 @@ monitor_params:
 - optional:
  - interval: default 10
  - timeout: default 2
- - retires: default 2
+ - retries: default 2
  - use_ssl: whether to use SSL, default is `false`
  - url_path: url path to request, appended after the member's IP address, default is `/`.
  - hostname: hostname to supply in HTTP `Host:` header, when using SSL this will also be supplied in SNI, default is none.
@@ -92,8 +92,8 @@ Perform a TCP connect, [optionally]send text, read response, succeeds if a reg e
 monitor_params:
 - optional:
  - interval: default 10
- - timeout: default 1
- - retires: default 2
+ - timeout: default 2
+ - retries: default 2
  - send_string: a string to send after connecting a socket
  - match_re: a reg exp to match in response (the reg exp compiles with re.IGNORECASE flag set)
 - required:
