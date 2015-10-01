@@ -1,4 +1,4 @@
-### v0.3.1
+### v0.3.1(Oct-2015)
 - fixed #4
 - increased TCP monitor default timeout from 1 to 2
 
