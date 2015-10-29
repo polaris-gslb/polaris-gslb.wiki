@@ -1,0 +1,274 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   width="84.094536mm"
+   height="31.921408mm"
+   viewBox="0 0 297.97277 113.10735"
+   id="svg4148"
+   version="1.1"
+   inkscape:version="0.91 r13725"
+   sodipodi:docname="polaris.svg"
+   inkscape:export-filename="/Users/lpoulopoulos/polaris.png"
+   inkscape:export-xdpi="81.569725"
+   inkscape:export-ydpi="81.569725">
+  <defs
+     id="defs4150">
+    <marker
+       inkscape:isstock="true"
+       style="overflow:visible"
+       id="marker6898"
+       refX="0"
+       refY="0"
+       orient="auto"
+       inkscape:stockid="Arrow2Mstart">
+      <path
+         transform="scale(0.6,0.6)"
+         d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
+         style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
+         id="path6900"
+         inkscape:connector-curvature="0" />
+    </marker>
+    <marker
+       inkscape:stockid="Arrow2Mstart"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="marker6286"
+       style="overflow:visible"
+       inkscape:isstock="true"
+       inkscape:collect="always">
+      <path
+         id="path6288"
+         style="fill:#004a94;fill-opacity:1;fill-rule:evenodd;stroke:#004a94;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
+         d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
+         transform="scale(0.6,0.6)"
+         inkscape:connector-curvature="0" />
+    </marker>
+    <marker
+       inkscape:isstock="true"
+       style="overflow:visible"
+       id="marker6022"
+       refX="0"
+       refY="0"
+       orient="auto"
+       inkscape:stockid="Arrow2Mstart"
+       inkscape:collect="always">
+      <path
+         transform="scale(0.6,0.6)"
+         d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
+         style="fill:#004a94;fill-opacity:1;fill-rule:evenodd;stroke:#004a94;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
+         id="path6024"
+         inkscape:connector-curvature="0" />
+    </marker>
+    <marker
+       inkscape:isstock="true"
+       style="overflow:visible"
+       id="marker5680"
+       refX="0"
+       refY="0"
+       orient="auto"
+       inkscape:stockid="Arrow2Mstart">
+      <path
+         transform="scale(0.6,0.6)"
+         d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
+         style="fill:#004a94;fill-opacity:1;fill-rule:evenodd;stroke:#004a94;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
+         id="path5682"
+         inkscape:connector-curvature="0" />
+    </marker>
+    <marker
+       inkscape:stockid="Arrow2Mstart"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="Arrow2Mstart"
+       style="overflow:visible"
+       inkscape:isstock="true"
+       inkscape:collect="always">
+      <path
+         id="path4738"
+         style="fill:#004a94;fill-opacity:1;fill-rule:evenodd;stroke:#004a94;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
+         d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
+         transform="scale(0.6,0.6)"
+         inkscape:connector-curvature="0" />
+    </marker>
+    <marker
+       inkscape:stockid="Arrow2Lstart"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="Arrow2Lstart"
+       style="overflow:visible"
+       inkscape:isstock="true">
+      <path
+         id="path4732"
+         style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
+         d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
+         transform="matrix(1.1,0,0,1.1,1.1,0)"
+         inkscape:connector-curvature="0" />
+    </marker>
+    <marker
+       inkscape:stockid="Arrow1Lstart"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="Arrow1Lstart"
+       style="overflow:visible"
+       inkscape:isstock="true">
+      <path
+         id="path4714"
+         d="M 0,0 5,-5 -12.5,0 5,5 0,0 Z"
+         style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:1pt;stroke-opacity:1"
+         transform="matrix(0.8,0,0,0.8,10,0)"
+         inkscape:connector-curvature="0" />
+    </marker>
+  </defs>
+  <sodipodi:namedview
+     id="base"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageopacity="0.0"
+     inkscape:pageshadow="2"
+     inkscape:zoom="2.8"
+     inkscape:cx="167.56934"
+     inkscape:cy="44.027814"
+     inkscape:document-units="px"
+     inkscape:current-layer="layer1"
+     showgrid="true"
+     inkscape:window-width="1440"
+     inkscape:window-height="790"
+     inkscape:window-x="0"
+     inkscape:window-y="1"
+     inkscape:window-maximized="1"
+     fit-margin-top="0"
+     fit-margin-left="0"
+     fit-margin-right="0"
+     fit-margin-bottom="0">
+    <inkscape:grid
+       type="xygrid"
+       id="grid4696"
+       originx="-108.92152"
+       originy="-1354.918" />
+  </sodipodi:namedview>
+  <metadata
+     id="metadata4153">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title></dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-54.010762,-253.59285)">
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:40px;line-height:125%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       x="80"
+       y="332.36221"
+       id="text4698"
+       sodipodi:linespacing="125%"
+       inkscape:export-filename="/Users/lpoulopoulos/polaris.png"
+       inkscape:export-xdpi="99.639221"
+       inkscape:export-ydpi="99.639221"><tspan
+         sodipodi:role="line"
+         id="tspan4700"
+         x="80"
+         y="332.36221"
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:60px;font-family:'Sukhumvit Set';-inkscape-font-specification:'Sukhumvit Set Bold';letter-spacing:8.89999962px">Polaris</tspan></text>
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#004a94;stroke-width:2;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:3;stroke-dasharray:none;stroke-opacity:1;marker-start:url(#Arrow2Mstart)"
+       d="m 139.4282,337.68054 0,28.00542"
+       id="path4708"
+       inkscape:connector-curvature="0"
+       inkscape:export-filename="/Users/lpoulopoulos/polaris.png"
+       inkscape:export-xdpi="99.639221"
+       inkscape:export-ydpi="99.639221" />
+    <path
+       inkscape:connector-curvature="0"
+       id="path5678"
+       d="m 139.8282,256.61653 0,44.20343"
+       style="fill:none;fill-rule:evenodd;stroke:#004a94;stroke-width:2;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:3;stroke-dasharray:none;stroke-opacity:1;marker-start:url(#marker5680)"
+       inkscape:export-filename="/Users/lpoulopoulos/polaris.png"
+       inkscape:export-xdpi="99.639221"
+       inkscape:export-ydpi="99.639221" />
+    <path
+       inkscape:connector-curvature="0"
+       id="path6020"
+       d="m 57.034438,318.15476 24.29159,0"
+       style="fill:none;fill-rule:evenodd;stroke:#004a94;stroke-width:2;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:3;stroke-dasharray:none;stroke-opacity:1;marker-start:url(#marker6022)"
+       inkscape:export-filename="/Users/lpoulopoulos/polaris.png"
+       inkscape:export-xdpi="99.639221"
+       inkscape:export-ydpi="99.639221" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#004a94;stroke-width:2;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:3;stroke-dasharray:none;stroke-opacity:1;marker-start:url(#marker6286)"
+       d="m 348.95985,318.28324 -35.99585,0"
+       id="path6284"
+       inkscape:connector-curvature="0"
+       inkscape:export-filename="/Users/lpoulopoulos/polaris.png"
+       inkscape:export-xdpi="99.639221"
+       inkscape:export-ydpi="99.639221" />
+    <path
+       inkscape:connector-curvature="0"
+       id="path6896"
+       d="m 286.89303,318.28324 -11.66449,0"
+       style="fill:none;fill-rule:evenodd;stroke:#004a94;stroke-width:2;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:3;stroke-dasharray:none;stroke-opacity:1"
+       inkscape:export-filename="/Users/lpoulopoulos/polaris.png"
+       inkscape:export-xdpi="99.639221"
+       inkscape:export-ydpi="99.639221" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#004a94;stroke-width:2;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:3;stroke-dasharray:none;stroke-opacity:1"
+       d="m 261.31868,318.28324 -15.11568,0"
+       id="path6986"
+       inkscape:connector-curvature="0"
+       inkscape:export-filename="/Users/lpoulopoulos/polaris.png"
+       inkscape:export-xdpi="99.639221"
+       inkscape:export-ydpi="99.639221" />
+    <path
+       inkscape:connector-curvature="0"
+       id="path6988"
+       d="m 229.82443,318.28324 -10.32683,0"
+       style="fill:none;fill-rule:evenodd;stroke:#004a94;stroke-width:2;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:3;stroke-dasharray:none;stroke-opacity:1"
+       inkscape:export-filename="/Users/lpoulopoulos/polaris.png"
+       inkscape:export-xdpi="99.639221"
+       inkscape:export-ydpi="99.639221" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#004a94;stroke-width:2;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:3;stroke-dasharray:none;stroke-opacity:1"
+       d="m 188.91327,318.28324 -9.50227,0"
+       id="path6990"
+       inkscape:connector-curvature="0"
+       inkscape:export-filename="/Users/lpoulopoulos/polaris.png"
+       inkscape:export-xdpi="99.639221"
+       inkscape:export-ydpi="99.639221" />
+    <path
+       inkscape:connector-curvature="0"
+       id="path6992"
+       d="m 166.4445,318.28324 -10.1635,0"
+       style="fill:none;fill-rule:evenodd;stroke:#004a94;stroke-width:2;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:3;stroke-dasharray:none;stroke-opacity:1"
+       inkscape:export-filename="/Users/lpoulopoulos/polaris.png"
+       inkscape:export-xdpi="99.639221"
+       inkscape:export-ydpi="99.639221" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#004a94;stroke-width:2;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:3;stroke-dasharray:none;stroke-opacity:1"
+       d="m 122.53488,318.28324 -14.54288,0"
+       id="path7420"
+       inkscape:connector-curvature="0"
+       inkscape:export-filename="/Users/lpoulopoulos/polaris.png"
+       inkscape:export-xdpi="99.639221"
+       inkscape:export-ydpi="99.639221" />
+  </g>
+</svg>
