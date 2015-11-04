@@ -87,7 +87,8 @@ pools:
 ```
 
 #### tcp
-Perform a TCP connect, [optionally]send text, read response, succeeds if a reg exp pattern match occurs. 
+Perform a TCP connect.
+[Optionally]: send text, read response. Succeeds if a reg exp pattern match occurs. 
 
 monitor_params:
 - optional:
