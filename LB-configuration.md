@@ -72,7 +72,7 @@ monitor_params:
  - use_ssl: whether to use SSL, default is `false`
  - url_path: url path to request, appended after the member's IP address, default is `/`.
  - hostname: hostname to supply in HTTP `Host:` header, when using SSL this will also be supplied in SNI, default is none.
- - port: port number to use, integer between 1 and 65535, if value is not provided, port 80 will be used with `use_ssl` set to `false`, port 443 will be used with `use_ssl` set to 'true'
+ - port: port number to use, integer between 1 and 65535, if value is not provided, port 80 will be used with `use_ssl` set to `false`, port 443 will be used with `use_ssl` set to `true`
 
 Example:
 ```yaml
