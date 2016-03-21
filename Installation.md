@@ -14,7 +14,7 @@ First, make sure you have Python**3.4.3+** and memcache installed and running.
 PowerDNS needs to be built with Remote Backend support, example installation from source(requires Boost libraries):
 
 ```shell
-PDNS_VERSION=3.4.6
+PDNS_VERSION=3.4.8
 
 # download and build pdns
 wget -P /tmp/ https://downloads.powerdns.com/releases/pdns-${PDNS_VERSION}.tar.bz2
