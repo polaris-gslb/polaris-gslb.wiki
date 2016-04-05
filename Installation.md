@@ -7,7 +7,7 @@
 - python-memcached
 - python-daemon-3K
 
-First, make sure you have Python**3.4.3+** and memcached installed and running.
+First, make sure you have Python **3.4.3+** and memcached installed and running.
 
 #### Install PowerDNS Authoritative Server
 
@@ -40,17 +40,16 @@ python3 setup.py install
 ```
 This should also install pyyaml, python-memcached and python-daemon-3K libraries via PIP.
 
-The following directory structure is created:
+The following files are created:
 ```
 /opt/polaris/
 ├── bin
 │   ├── check-pdns
-│   ├── check-polaris-health
-│   ├── get-generic-state
-│   ├── get-heartbeat
-│   ├── get-ppdns-state
 │   ├── polaris-health
-│   └── polaris-pdns
+│   ├── polaris-health-control
+│   ├── polaris-memcache-control
+│   ├── polaris-pdns
+│   └── polaris-pdns-control
 ├── etc
 │   ├── pdns.conf.dist
 │   ├── polaris-health.yaml.dist
@@ -58,14 +57,16 @@ The following directory structure is created:
 │   ├── polaris-pdns.yaml.dist
 │   └── polaris-topology.yaml.dist
 └── run
+
+/etc/default/polaris
 ```
+
+Ensure /etc/default/polaris has a correct $PATH to py3 executable
 
 Install the Polaris-specific PDNS configuration file
 ```shell
 cp /opt/polaris/etc/pdns.conf.dist /usr/local/etc/pdns.conf
 ```
-
-Set a correct path to python3 executable in /usr/local/etc/pdns.conf `remote-connection-string` parameter
 
 Copy /opt/polaris/etc/*.dist files into *.yaml or create new ones and configure:
 
@@ -76,4 +77,6 @@ Copy /opt/polaris/etc/*.dist files into *.yaml or create new ones and configure:
 
 Start pdns `/etc/init.d/pdns start`
 
-Use `/opt/polaris/bin/polaris-health [-d] (start|restart|stop)` to control the Polaris health application.
+Use `/opt/polaris/bin/polaris-health [status|start|start-debug|stop|restart]` to control the Polaris health application.
+
+`/opt/polaris/bin/polaris-memcache-control [get-generic-state|get-ppdns-state|get-heartbeat|check-heartbeat]` can be used to get/check various memcache values set by Polaris.
