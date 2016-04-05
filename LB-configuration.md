@@ -2,7 +2,7 @@ LB configuration file /opt/polaris/etc/polaris-lb.yaml consists of two sections:
 - pools:
     - Defines pools of backend server end-points, health monitor, load balancing method and other associated information.
 - globalnames:
-    - Define FQDNs to perform GSLB against
+    - Defines FQDNs to perform GSLB against
 
 Example:
 ```yaml
@@ -17,18 +17,18 @@ pools:
         fallback: any
         max_addrs_returned: 2
         members:
-            10.1.1.2:
-                name: www1-dc1
-                weight: 1
-            10.1.1.3:
-                name: www2-dc1
-                weight: 1
-            192.168.1.2:
-                name: www3-dc2
-                weight: 1
-            192.168.1.3:
-                name: www4-dc2
-                weight: 1
+        - ip: 10.1.1.2:
+          name: www1-dc1
+          weight: 1
+        - ip: 10.1.1.3:
+          name: www2-dc1
+          weight: 1
+        - ip: 192.168.1.2:
+          name: www3-dc2
+          weight: 1
+        - ip: 192.168.1.3:
+          name: www4-dc2
+          weight: 1
 
 globalnames:
     www.example.com:
@@ -43,6 +43,7 @@ Parameters:
 - lb_method - load balancing method to use
     - wrr: weighted round-robin
     - twrr: topology weighted round-robin 
+    - fogroup: failover group, when this method is assigned, IP address of the first configured member that is healthy is handed out continuously, unless the member becomes unhealthy, then, the next healthy member IP is handed out etc.
 - fallback - resolution behavior when all members of the pool are DOWN
     - any: default, perform distribution amongst all the configured members with non-0 weight(ignore health status)
     - refuse: refuse all queries
@@ -58,7 +59,7 @@ Parameters:
 
 Common optional params:
 - interval: how often perform a probe, seconds, min: 1, max: 3600
-- timeout: timeout to set on a socket, seconds, min: 0.1, max: 5
+- timeout: timeout, seconds, min: 0.1, max: 5
 - retries: how many times to retry before declaring the member DOWN, min: 0, max: 5
 
 #### http
@@ -67,7 +68,7 @@ Perform HTTP(S) GET, succeeds if response HTTP status is 200
 monitor_params:
 - optional:
  - interval: default 10
- - timeout: default 2
+ - timeout: default 5
  - retries: default 2
  - use_ssl: whether to use SSL, default is `false`
  - url_path: url path to request, appended after the member's IP address, default is `/`.
@@ -92,7 +93,7 @@ Perform a TCP connect. (Optionally: send text, read response, match a reg exp pa
 monitor_params:
 - optional:
  - interval: default 10
- - timeout: default 2
+ - timeout: default 5
  - retries: default 2
  - send_string: a string to send after connecting a socket
  - match_re: a reg exp to match in response (the reg exp compiles with re.IGNORECASE flag set)
