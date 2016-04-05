@@ -4,10 +4,10 @@
 - memcache
 - Python3.4.3+
 - pyyaml
-- python3-memcached
+- python-memcached
 - python-daemon-3K
 
-First, make sure you have Python**3.4.3+** and memcache installed and running.
+First, make sure you have Python**3.4.3+** and memcached installed and running.
 
 #### Install PowerDNS Authoritative Server
 
@@ -38,7 +38,7 @@ git clone https://github.com/polaris-gslb/polaris-gslb.git
 cd polaris-gslb
 python3 setup.py install
 ```
-This should also install pyyaml, python3-memcached and python-daemon-3K libraries via PIP.
+This should also install pyyaml, python-memcached and python-daemon-3K libraries via PIP.
 
 The following directory structure is created:
 ```
