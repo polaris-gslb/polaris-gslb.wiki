@@ -4,9 +4,7 @@ enhancement and consists of:
 1) Polaris health - takes in a configuration dictionary specifying pools
 of backend servers, associated health checks etc., builds a health state
 table, iterates over it periodically and issues health probes that get
-processed asynchronously by a pool of worker processes, communication
-between the central synchronization process and the workers is
-via multiprocessing.Queue(). State information is propagated into a shared
+processed asynchronously by a pool of workers. State information is propagated into a shared
 memory(memcache). Runs as a daemon.
 
 2) Polaris PDNS - PowerDNS Remote Backend JSON-API plugin, performs DNS
@@ -29,15 +27,15 @@ pools:
         lb_method: twrr 
         fallback: any
         members:
-            10.1.1.1:
-                name: www1-dc1
-                weight: 3
-            172.16.1.1:
-                name: www2-dc2
-                weight: 2
-            172.16.1.2:
-                name: www3-dc2
-                weight: 3
+        - ip: 10.1.1.1:
+          name: www1-dc1
+          weight: 3
+        - ip: 172.16.1.1:
+          name: www2-dc2
+          weight: 2
+        - 172.16.1.2:
+          name: www3-dc2
+          weight: 3
 
 globalnames:
     www.example.com:
@@ -53,4 +51,4 @@ datacenter2:
     - 172.16.0.0/16
 ```
 
-Updating the configuration(involves the health tracker restart) does not impact the front-end DNS resolution and is seamless to the clients.
+Updating the configuration(involves the Polaris health restart) does not impact the front-end DNS resolution and is seamless to the clients.
