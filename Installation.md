@@ -61,7 +61,7 @@ The following files are created:
 /etc/default/polaris
 ```
 
-Ensure /etc/default/polaris has a correct $PATH to py3 executable
+Ensure /etc/default/polaris has a correct $PATH to py3 executable.
 
 Install the Polaris-specific PDNS configuration file
 ```shell
