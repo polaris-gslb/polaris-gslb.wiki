@@ -48,7 +48,7 @@ Parameters:
     - any: default, perform distribution amongst all the configured members with non-0 weight(ignore health status)
     - refuse: refuse all queries
 Note: fallback is set to "any" with all member weights set to 0 will result in a NOERROR response with no answer section data.
-- max_addrs_returned - maximum number of A records to return in response, default is 1
+- max_addrs_returned - maximum number of A records to return in response, min: 1, max: 32, default: 1
 
 ### members
 Parameters:
