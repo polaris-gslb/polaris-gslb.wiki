@@ -20,7 +20,7 @@ PDNS_VERSION=3.4.8
 wget -P /tmp/ https://downloads.powerdns.com/releases/pdns-${PDNS_VERSION}.tar.bz2
 tar -xvf /tmp/pdns-${PDNS_VERSION}.tar.bz2 -C /tmp
 cd /tmp/pdns-${PDNS_VERSION}
-./configure --with-modules="remote" && make -j 8 && make install
+./configure --with-modules="remote" && make -j 4 && make install
 
 # install pdns init script
 cp pdns/pdns /etc/init.d/
