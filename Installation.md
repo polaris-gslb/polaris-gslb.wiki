@@ -33,7 +33,7 @@ rm -rf /tmp/pdns-${PDNS_VERSION}.tar.bz2 /tmp/pdns-${PDNS_VERSION}
 ```
 
 #### Install Polaris GSLB
-```
+```shell
 git clone https://github.com/polaris-gslb/polaris-gslb.git
 cd polaris-gslb
 sudo /path/to/py3/bin/python3 setup.py install
