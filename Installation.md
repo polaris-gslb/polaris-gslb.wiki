@@ -61,7 +61,7 @@ The following files are created:
 /etc/default/polaris
 ```
 
-Ensure /etc/default/polaris has a correct $PATH to py3 executable, e.g.:
+Ensure /etc/default/polaris has a correct PATH to py3 executable, e.g.:
 ```shell
 export PATH=$PATH:/opt/python3/bin
 export POLARIS_INSTALL_PREFIX=/opt/polaris
