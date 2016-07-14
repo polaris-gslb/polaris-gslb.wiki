@@ -36,7 +36,7 @@ rm -rf /tmp/pdns-${PDNS_VERSION}.tar.bz2 /tmp/pdns-${PDNS_VERSION}
 ```
 git clone https://github.com/polaris-gslb/polaris-gslb.git
 cd polaris-gslb
-python3 setup.py install
+sudo /path/to/py3/bin/python3 setup.py install
 ```
 This should also install pyyaml, python-memcached and python-daemon-3K libraries via PIP.
 
