@@ -7,8 +7,6 @@
 - python-memcached
 - python-daemon-3K
 
-First, make sure you have Python **3.4.3+** and memcached installed and running.
-
 ### Install Polaris GSLB.
 ```shell
 git clone https://github.com/polaris-gslb/polaris-gslb.git
