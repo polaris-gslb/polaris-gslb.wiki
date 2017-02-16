@@ -64,12 +64,14 @@ cd /tmp/pdns-${PDNS_VERSION}
 ./configure --with-modules="remote" && make -j 4
 sudo make install
 
-# install pdns init script
-sudo cp pdns/pdns /etc/init.d/pdns
-sudo chmod o+x /etc/init.d/pdns
+# install pdns systemd file
+sudo cp pdns/pdns.service.in /etc/systemd/system/multi-user.target.wants/pdns.service
 
-# add pdns to start-up 
-sudo chkconfig --add pdns
+# edit pdns.service and set @sbindir@ to the path to pdns_server binary
+# additionally I had to change Type from notify to simple, e.g.:
+# [Service]
+# Type=simple
+# ExecStart=/usr/local/sbin/pdns_server --guardian=no --daemon=no --disable-syslog --write-pid=no
 
 # clean up
 sudo rm -rf /tmp/pdns-${PDNS_VERSION}.tar.bz2 /tmp/pdns-${PDNS_VERSION}
