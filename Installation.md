@@ -38,7 +38,7 @@ _ssl _ssl.c \
     -L$(SSL)/lib64 -lssl -lcrypto
 ```
 
-Configure, compile and install, `--enable-optimizations` is an optional parameter that, supposedly, makes Python code run 10% faster on average, but also greatly increases the time needed to install Python.
+Configure, compile and install, `--enable-optimizations` is an optional parameter that, supposedly, makes Python code run 10% faster on average (also greatly increases the time needed to install Python).
 ```shell
 ./configure --prefix=${INSTALL_PREFIX} --enable-optimizations
 make -j 4
