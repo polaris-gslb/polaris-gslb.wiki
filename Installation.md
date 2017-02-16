@@ -9,6 +9,44 @@
 
 First, make sure you have Python **3.4.3+** and memcached installed and running.
 
+#### Install Python
+
+If you don't have Python3 installed, here is an example procedure of building from source on CentOS 7.
+
+Install system libraries.
+```shell
+sudo yum -y install openssl-devel readline-devel
+```
+
+Download and unpack Python.
+```shell
+PYTHON_VERSION=3.5.3
+INSTALL_PREFIX=/opt/python3
+
+wget https://www.python.org/ftp/python/${PYTHON_VERSION}/Python-${PYTHON_VERSION}.tgz
+tar -xvf Python-${PYTHON_VERSION}.tgz
+cd Python-${PYTHON_VERSION}
+```
+
+Edit Modules/Setup.dist to enable SSL.
+```
+# Socket module helper for SSL support; you must comment out the other
+# socket line above, and possibly edit the SSL variable:
+SSL=/usr
+_ssl _ssl.c \
+    -DUSE_SSL -I$(SSL)/include -I$(SSL)/include/openssl \
+    -L$(SSL)/lib64 -lssl -lcrypto
+```
+
+Configure, compile and install, `--enable-optimizations` is an optional parameter that, supposedly, makes Python code run 10% faster on average, but also greatly increases the time needed to install Python.
+```shell
+./configure --prefix=${INSTALL_PREFIX} --enable-optimizations
+make -j 4
+sudo make install
+```
+
+Add `/opt/python3/bin` to the PATH.
+
 #### Install PowerDNS Authoritative Server
 
 PowerDNS needs to be built with Remote Backend support, example installation from source(requires Boost libraries):
