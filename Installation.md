@@ -64,11 +64,11 @@ cd /tmp/pdns-${PDNS_VERSION}
 sudo ./configure --with-modules="remote" && make -j 4 && make install
 
 # install pdns init script
-sudo cp pdns/pdns.init /etc/init.d/
-sudo chmod o+x /etc/init.d/pdns.init
+sudo cp pdns/pdns.init /etc/init.d/pdns
+sudo chmod o+x /etc/init.d/pdns
 
-# add pdns.init to start-up 
-sudo chkconfig --add pdns.init
+# add pdns to start-up 
+sudo chkconfig --add pdns
 
 # clean up
 sudo rm -rf /tmp/pdns-${PDNS_VERSION}.tar.bz2 /tmp/pdns-${PDNS_VERSION}
