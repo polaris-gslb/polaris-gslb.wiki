@@ -61,10 +61,11 @@ PDNS_VERSION=4.0.3
 wget -P /tmp/ https://downloads.powerdns.com/releases/pdns-${PDNS_VERSION}.tar.bz2
 tar -xvf /tmp/pdns-${PDNS_VERSION}.tar.bz2 -C /tmp
 cd /tmp/pdns-${PDNS_VERSION}
-sudo ./configure --with-modules="remote" && make -j 4 && make install
+./configure --with-modules="remote" && make -j 4
+sudo make install
 
 # install pdns init script
-sudo cp pdns/pdns.init /etc/init.d/pdns
+sudo cp pdns/pdns /etc/init.d/pdns
 sudo chmod o+x /etc/init.d/pdns
 
 # add pdns to start-up 
