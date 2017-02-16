@@ -49,25 +49,29 @@ Add `/opt/python3/bin` to the PATH.
 
 ### Install PowerDNS Authoritative Server.
 
-PowerDNS needs to be built with Remote Backend support, example installation from source(requires Boost libraries):
+PowerDNS needs to be built with Remote Backend support, example installation from source on CentOS 7.
 
 ```shell
-PDNS_VERSION=3.4.8
+# install system libraries
+sudo yum -y install gcc-c++ boost boost-devel
+
+PDNS_VERSION=4.0.3
 
 # download and build pdns
 wget -P /tmp/ https://downloads.powerdns.com/releases/pdns-${PDNS_VERSION}.tar.bz2
 tar -xvf /tmp/pdns-${PDNS_VERSION}.tar.bz2 -C /tmp
 cd /tmp/pdns-${PDNS_VERSION}
-./configure --with-modules="remote" && make -j 4 && make install
+sudo ./configure --with-modules="remote" && make -j 4 && make install
 
 # install pdns init script
-cp pdns/pdns /etc/init.d/
+sudo cp pdns/pdns.init /etc/init.d/
+sudo chmod o+x /etc/init.d/pdns.init
 
-# add pdns to start-up 
-chkconfig --add pdns
+# add pdns.init to start-up 
+sudo chkconfig --add pdns.init
 
 # clean up
-rm -rf /tmp/pdns-${PDNS_VERSION}.tar.bz2 /tmp/pdns-${PDNS_VERSION}
+sudo rm -rf /tmp/pdns-${PDNS_VERSION}.tar.bz2 /tmp/pdns-${PDNS_VERSION}
 ```
 
 ### Install Polaris GSLB.
