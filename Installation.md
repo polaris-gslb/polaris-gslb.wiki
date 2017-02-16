@@ -1,4 +1,4 @@
-### Dependancies
+### Dependancies.
 
 - PowerDNS Authoritative Server
 - memcache
@@ -9,7 +9,7 @@
 
 First, make sure you have Python **3.4.3+** and memcached installed and running.
 
-### Install Python
+### Install Python3.
 
 If you don't have the minimum required version of Python3 installed, here is an example procedure of installing it from source to an alternative directory on CentOS 7.
 
@@ -47,7 +47,7 @@ sudo make install
 
 Add `/opt/python3/bin` to the PATH.
 
-### Install PowerDNS Authoritative Server
+### Install PowerDNS Authoritative Server.
 
 PowerDNS needs to be built with Remote Backend support, example installation from source(requires Boost libraries):
 
@@ -70,7 +70,7 @@ chkconfig --add pdns
 rm -rf /tmp/pdns-${PDNS_VERSION}.tar.bz2 /tmp/pdns-${PDNS_VERSION}
 ```
 
-### Install Polaris GSLB
+### Install Polaris GSLB.
 ```shell
 git clone https://github.com/polaris-gslb/polaris-gslb.git
 cd polaris-gslb
