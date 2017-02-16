@@ -11,7 +11,7 @@ First, make sure you have Python **3.4.3+** and memcached installed and running.
 
 #### Install Python
 
-If you don't have Python3 installed, here is an example procedure of building from source on CentOS 7.
+If you don't have Python3 installed, here is an example procedure of building it from source on CentOS 7.
 
 Install system libraries.
 ```shell
