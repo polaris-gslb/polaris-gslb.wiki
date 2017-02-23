@@ -53,7 +53,7 @@ Note: fallback is set to "any" with all member weights set to 0 will result in a
 ### members
 Parameters:
 - name: name or description of the member, informational only
-- weight: weight of the server, if set to 0 the server is disabled
+- weight: weight of the server, min:0(server is disabled), max:10
  
 ## Monitors
 
