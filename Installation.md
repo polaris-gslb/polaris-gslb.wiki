@@ -44,7 +44,7 @@ export POLARIS_INSTALL_PREFIX=/opt/polaris
 
 Install the Polaris-specific PDNS configuration file
 ```shell
-cp /opt/polaris/etc/pdns.conf.dist /usr/local/etc/pdns.conf
+cp /opt/polaris/etc/pdns.conf.dist /etc/pdns/pdns.conf
 ```
 
 Copy /opt/polaris/etc/*.dist files into *.yaml or create new ones and configure:
@@ -54,7 +54,7 @@ Copy /opt/polaris/etc/*.dist files into *.yaml or create new ones and configure:
 - polaris-health.yaml - Polaris health general parameters
 - polaris-pdns.yaml - Polaris PDNS general parameters
 
-Start pdns `/etc/init.d/pdns start`
+Start pdns.
 
 Use `/opt/polaris/bin/polaris-health [status|start|start-debug|stop|restart]` to control the Polaris health application.
 
