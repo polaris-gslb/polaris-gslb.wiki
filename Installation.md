@@ -58,6 +58,6 @@ Start pdns `/etc/init.d/pdns start`
 
 Use `/opt/polaris/bin/polaris-health [status|start|start-debug|stop|restart]` to control the Polaris health application.
 
-`/opt/polaris/bin/polaris-memcache-control [get-generic-state|get-ppdns-state|get-heartbeat|check-heartbeat]` can be used to display various memcache values set by Polaris.
+`/opt/polaris/bin/polaris-memcache-control 127.0.0.1 [get-generic-state|get-ppdns-state|get-heartbeat|check-heartbeat]` can be used to display various memcache values set by Polaris.
 * `get-ppdns-state` shows the state table used for query distribution
 * `get-generic-state` shows the full health table
