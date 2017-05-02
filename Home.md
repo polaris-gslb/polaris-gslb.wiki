@@ -2,4 +2,4 @@
 
 * [Overview](Overview)
 * [Installation](Installation)
-* [LB configuration](LB configuration)
+* [LB configuration](LB-configuration)
