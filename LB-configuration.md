@@ -49,12 +49,12 @@ Parameters:
     - any: default, perform distribution amongst all the configured members with non-0 weight(ignore health status)
     - refuse: refuse all queries
 Note: fallback is set to "any" with all member weights set to 0 will result in a NOERROR response with no answer section data.
-- max_addrs_returned - maximum number of A records to return in response, min: 1, max: 32, default: 1
+- max_addrs_returned - maximum number of A records to return in response, large responses will go over TCP min: 1, max: 1024, default: 1
 
 ### members
 Parameters:
 - name: name or description of the member, informational only
-- weight: weight of the server, min:0(server is disabled), max:10
+- weight: weight of the server, min: 0(server is disabled), max: 10
 - monitor_ip: optional IP address to issue health checks against, allows to configure health endpoints on a server that is different from the server providing the service itself
  
 ## Monitors
