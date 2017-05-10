@@ -1,6 +1,6 @@
 ### Dependancies.
 
-- PowerDNS Authoritative Server
+- PowerDNS Authoritative Server + remote backend. 
 - memcache
 - Python3.4.3+
 - pyyaml
