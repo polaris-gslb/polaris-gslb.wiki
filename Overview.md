@@ -33,7 +33,7 @@ pools:
         - ip: 172.16.1.1:
           name: www2-dc2
           weight: 2
-        - 172.16.1.2:
+        - ip: 172.16.1.2:
           name: www3-dc2
           weight: 3
 
