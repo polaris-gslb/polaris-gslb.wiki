@@ -17,17 +17,17 @@ pools:
         fallback: any
         max_addrs_returned: 2
         members:
-        - ip: 10.1.1.2:
+        - ip: 10.1.1.2
           monitor_ip: 172.16.1.3
           name: www1-dc1
           weight: 1
-        - ip: 10.1.1.3:
+        - ip: 10.1.1.3
           name: www2-dc1
           weight: 1
-        - ip: 192.168.1.2:
+        - ip: 192.168.1.2
           name: www3-dc2
           weight: 1
-        - ip: 192.168.1.3:
+        - ip: 192.168.1.3
           name: www4-dc2
           weight: 1
 
