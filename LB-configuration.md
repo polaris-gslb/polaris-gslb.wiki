@@ -1,4 +1,4 @@
-LB configuration file /opt/polaris/etc/polaris-lb.yaml consists of two sections:1111
+LB configuration file /opt/polaris/etc/polaris-lb.yaml consists of two sections:
 - pools:
     - Defines pools of backend server end-points, health monitor, load balancing method and other associated information.
 - globalnames:
