@@ -1,4 +1,4 @@
-### Dependancies.
+### Dependencies.
 
 - PowerDNS Authoritative Server + remote backend. 
 - memcache
