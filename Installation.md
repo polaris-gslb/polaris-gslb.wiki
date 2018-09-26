@@ -1,4 +1,4 @@
-### Dependencies.
+### Dependencies
 
 - PowerDNS Authoritative Server + remote backend. 
 - memcache
@@ -7,7 +7,14 @@
 - python-memcached
 - python-daemon-3K
 
-### Install Polaris GSLB.
+#### CentOS 7 dependencies installation example
+```
+yum install -y epel-release
+yum install -y python34 python34-pip python34-PyYAML pdns pdns-backend-remote
+pip3 install python3-memcached python-daemon-3K
+```
+
+### Install Polaris GSLB
 ```shell
 git clone https://github.com/polaris-gslb/polaris-gslb.git
 cd polaris-gslb
@@ -54,7 +61,7 @@ Copy /opt/polaris/etc/*.dist files into *.yaml or create new ones and configure:
 - polaris-health.yaml - Polaris health general parameters
 - polaris-pdns.yaml - Polaris PDNS general parameters
 
-Start pdns.
+Start pdns
 
 Use `/opt/polaris/bin/polaris-health [status|start|start-debug|stop|restart]` to control the Polaris health application.
 
