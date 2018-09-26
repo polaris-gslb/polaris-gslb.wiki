@@ -18,7 +18,7 @@ pip3 install python3-memcached python-daemon-3K
 ```shell
 git clone https://github.com/polaris-gslb/polaris-gslb.git
 cd polaris-gslb
-sudo /path/to/py3/bin/python3 setup.py install
+/path/to/py3/bin/python3 setup.py install
 ```
 This should also install pyyaml, python-memcached and python-daemon-3K libraries via PIP.
 
