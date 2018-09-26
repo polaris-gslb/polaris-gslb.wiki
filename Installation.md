@@ -10,7 +10,7 @@
 #### CentOS 7 dependencies installation example
 ```
 yum install -y epel-release
-yum install -y python34 python34-pip python34-PyYAML pdns pdns-backend-remote
+yum install -y python34 python34-pip python34-PyYAML pdns pdns-backend-remote memcached
 pip3 install python3-memcached python-daemon-3K
 ```
 
