@@ -60,7 +60,7 @@ Parameters:
 ## Monitors
 
 Common optional params:
-- interval: how often perform a probe, seconds, min: 1, max: 3600
+- interval: how often to perform a probe, seconds, min: 1, max: 3600
 - timeout: timeout, seconds, min: 0.1, max: 10
 - retries: how many times to retry before declaring the member DOWN, min: 0, max: 5
 
